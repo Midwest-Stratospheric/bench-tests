@@ -1,9 +1,9 @@
 {
   "title": "Aerostratospheric automated bench test results",
-  "updated_utc": "2026-12-31T22:58:38Z",
+  "updated_utc": "2026-12-31T22:58:51Z",
   "updated_ct": "2026-12-31 16:58 CT",
-  "total": 19,
-  "passed": 19,
+  "total": 27,
+  "passed": 27,
   "failed": 0,
   "suites": [
     {
@@ -22,10 +22,13 @@
       "id": "sensors",
       "name": "Sensor data sanity and range checks",
       "schedule": "Tue and Fri, 10:00 AM CT",
-      "total": 0,
-      "passed": 0,
-      "failed": 0,
-      "run_ct": null
+      "run_utc": "2026-12-31T22:58:51Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "70cc0b6",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080",
+      "total": 8,
+      "passed": 8,
+      "failed": 0
     },
     {
       "id": "flight",
@@ -223,6 +226,166 @@
       "run_ct": "2026-12-31 16:58 CT",
       "commit": "06f2696",
       "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268"
+    },
+    {
+      "id": "onboard-temperature-range",
+      "suite": "sensors",
+      "name": "Onboard temperature stays inside physical limits",
+      "icon": "🌡️",
+      "status": "pass",
+      "metrics": {
+        "rows": 1570,
+        "missing": 0,
+        "min_c": -39.2,
+        "max_c": 25.8,
+        "limits_c": [
+          -90,
+          60
+        ]
+      },
+      "detail": "Limits are the physical range for Earth atmosphere from the surface to the stratopause.",
+      "duration_ms": 3.9,
+      "run_utc": "2026-12-31T22:58:51Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "70cc0b6",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+    },
+    {
+      "id": "onboard-pressure-range",
+      "suite": "sensors",
+      "name": "Onboard pressure stays inside physical limits",
+      "icon": "📉",
+      "status": "pass",
+      "metrics": {
+        "valid_rows": 570,
+        "min_valid_pa": 18702.0,
+        "max_valid_pa": 100880.0,
+        "rows_above_108000_pa": 9,
+        "unflagged_rows_above_108000_pa": 0
+      },
+      "detail": "Checked on rows with valid pressure. Readings above 108,000 Pa occur only where the sensor is flagged at its floor region during descent.",
+      "duration_ms": 2.8,
+      "run_utc": "2026-12-31T22:58:51Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "70cc0b6",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+    },
+    {
+      "id": "onboard-pressure-sensor-floor",
+      "suite": "sensors",
+      "name": "Pressure sensor floor is detected and flagged",
+      "icon": "🧱",
+      "status": "pass",
+      "metrics": {
+        "lowest_pressure_pa": 17780.0,
+        "rows_flagged_sensor_floor": 745,
+        "rows_total": 1315,
+        "unflagged_rows_near_floor": 0
+      },
+      "detail": "The pressure sensor bottoms out near its floor; flagged rows are excluded from pressure based checks.",
+      "duration_ms": 2.7,
+      "run_utc": "2026-12-31T22:58:51Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "70cc0b6",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+    },
+    {
+      "id": "onboard-gps-altitude-range",
+      "suite": "sensors",
+      "name": "GPS altitude stays between ground level and 40 km",
+      "icon": "🛰️",
+      "status": "pass",
+      "metrics": {
+        "rows": 1570,
+        "min_m": 150.0,
+        "max_m": 30089.0
+      },
+      "detail": "Range check on GPS altitude.",
+      "duration_ms": 3.0,
+      "run_utc": "2026-12-31T22:58:51Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "70cc0b6",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+    },
+    {
+      "id": "onboard-peak-altitude",
+      "suite": "sensors",
+      "name": "Peak GPS altitude matches the published 30,089 m",
+      "icon": "🚀",
+      "status": "pass",
+      "metrics": {
+        "peak_m": 30089.0,
+        "peak_ft": 98717.0,
+        "peak_utc": "2026-11-20T00:11:24Z",
+        "published_peak_m": 30089,
+        "published_peak_utc": "2026-11-20T00:11:24Z"
+      },
+      "detail": "Peak recomputed from the cleaned onboard log and compared with the published flight summary.",
+      "duration_ms": 3.0,
+      "run_utc": "2026-12-31T22:58:51Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "70cc0b6",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+    },
+    {
+      "id": "onboard-gps-fix-flags",
+      "suite": "sensors",
+      "name": "GPS fix flags agree with the lock code",
+      "icon": "🔒",
+      "status": "pass",
+      "metrics": {
+        "rows": 1570,
+        "stale_rows": 368,
+        "mismatches": 0
+      },
+      "detail": "Lock code 3 means a fresh fix; other codes repeat the last fix.",
+      "duration_ms": 3.0,
+      "run_utc": "2026-12-31T22:58:51Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "70cc0b6",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+    },
+    {
+      "id": "aprs-temperature-range",
+      "suite": "sensors",
+      "name": "APRS tracker temperature stays inside physical limits",
+      "icon": "🌡️",
+      "status": "pass",
+      "metrics": {
+        "packets": 134,
+        "min_c": -54.0,
+        "max_c": 22.0,
+        "limits_c": [
+          -90,
+          60
+        ]
+      },
+      "detail": "Range check on tracker temperature.",
+      "duration_ms": 0.5,
+      "run_utc": "2026-12-31T22:58:51Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "70cc0b6",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+    },
+    {
+      "id": "aprs-satellite-count",
+      "suite": "sensors",
+      "name": "Reported satellite counts are plausible and low satellite fixes are flagged",
+      "icon": "🛰️",
+      "status": "pass",
+      "metrics": {
+        "packets": 134,
+        "min_sats": 2,
+        "max_sats": 9,
+        "low_sat_packets": 1,
+        "low_sat_unflagged": 0
+      },
+      "detail": "GPS satellite count between 0 and 32; fixes with fewer than 4 satellites should carry a data flag.",
+      "duration_ms": 0.5,
+      "run_utc": "2026-12-31T22:58:51Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "70cc0b6",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
     },
     {
       "id": "standard-atmosphere-reference",
