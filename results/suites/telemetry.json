@@ -1,0 +1,157 @@
+{
+  "suite": "telemetry",
+  "suite_name": "Telemetry and APRS packet decoding",
+  "run_utc": "2026-12-31T22:58:19Z",
+  "run_ct": "2026-12-31 16:58 CT",
+  "commit": "06f2696",
+  "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268",
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "tests": [
+    {
+      "id": "aprs-frames-decode",
+      "suite": "telemetry",
+      "name": "Every recorded APRS position frame decodes",
+      "icon": "📡",
+      "status": "pass",
+      "metrics": {
+        "frames": 134,
+        "decoded": 134,
+        "undecoded": 0
+      },
+      "detail": "Uncompressed APRS position reports parsed with course, speed, altitude and comment.",
+      "duration_ms": 2.1,
+      "run_utc": "2026-12-31T22:58:19Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268"
+    },
+    {
+      "id": "aprs-callsign",
+      "suite": "telemetry",
+      "name": "Source callsign is KE9CFY-11 on every frame",
+      "icon": "📻",
+      "status": "pass",
+      "metrics": {
+        "frames": 134,
+        "callsigns": {
+          "KE9CFY-11": 134
+        }
+      },
+      "detail": "Decoded source callsign and SSID.",
+      "duration_ms": 1.8,
+      "run_utc": "2026-12-31T22:58:19Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268"
+    },
+    {
+      "id": "aprs-position-decode",
+      "suite": "telemetry",
+      "name": "Decoded latitude and longitude match the published positions",
+      "icon": "🧭",
+      "status": "pass",
+      "metrics": {
+        "frames_compared": 134,
+        "max_abs_diff_deg": 3e-06,
+        "tolerance_deg": 0.0002
+      },
+      "detail": "Positions converted from degrees and decimal minutes.",
+      "duration_ms": 1.8,
+      "run_utc": "2026-12-31T22:58:19Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268"
+    },
+    {
+      "id": "aprs-altitude-decode",
+      "suite": "telemetry",
+      "name": "Decoded /A= altitude matches the published altitude",
+      "icon": "⛰️",
+      "status": "pass",
+      "metrics": {
+        "frames": 134,
+        "mismatches": 0,
+        "max_ft_to_m_diff_m": 0.494
+      },
+      "detail": "Altitude extension in feet, checked against feet and metres columns.",
+      "duration_ms": 1.8,
+      "run_utc": "2026-12-31T22:58:19Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268"
+    },
+    {
+      "id": "aprs-course-speed-decode",
+      "suite": "telemetry",
+      "name": "Decoded course and speed match the published values",
+      "icon": "💨",
+      "status": "pass",
+      "metrics": {
+        "frames": 134,
+        "mismatches": 0
+      },
+      "detail": "Course in degrees and speed in knots from the data extension.",
+      "duration_ms": 1.7,
+      "run_utc": "2026-12-31T22:58:19Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268"
+    },
+    {
+      "id": "aprs-comment-telemetry",
+      "suite": "telemetry",
+      "name": "Comment telemetry (frame, satellites, battery, temperature, pressure) decodes",
+      "icon": "🔋",
+      "status": "pass",
+      "metrics": {
+        "frames": 134,
+        "comments_decoded": 134,
+        "mismatches": 0
+      },
+      "detail": "StrTrk comment fields compared with the decoded columns.",
+      "duration_ms": 2.0,
+      "run_utc": "2026-12-31T22:58:19Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268"
+    },
+    {
+      "id": "aprs-symbol",
+      "suite": "telemetry",
+      "name": "APRS symbol is the balloon symbol on every frame",
+      "icon": "🎈",
+      "status": "pass",
+      "metrics": {
+        "symbols": {
+          "/O": 134
+        },
+        "expected": "/O (balloon, primary table)"
+      },
+      "detail": "Symbol table and code characters.",
+      "duration_ms": 1.7,
+      "run_utc": "2026-12-31T22:58:19Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268"
+    },
+    {
+      "id": "aprs-time-ct-consistency",
+      "suite": "telemetry",
+      "name": "Central Time column matches UTC on every packet",
+      "icon": "🕒",
+      "status": "pass",
+      "metrics": {
+        "packets": 134,
+        "mismatches": 0
+      },
+      "detail": "UTC converted with America/Chicago rules.",
+      "duration_ms": 1.3,
+      "run_utc": "2026-12-31T22:58:19Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268"
+    }
+  ]
+}

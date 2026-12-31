@@ -1,0 +1,14 @@
+{
+  "runs": [
+    {
+      "suite": "telemetry",
+      "run_utc": "2026-12-31T22:58:19Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268",
+      "total": 8,
+      "passed": 8,
+      "failed": 0
+    }
+  ]
+}
