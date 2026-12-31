@@ -1,9 +1,9 @@
 {
   "title": "Aerostratospheric automated bench test results",
-  "updated_utc": "2026-12-31T22:58:19Z",
+  "updated_utc": "2026-12-31T22:58:30Z",
   "updated_ct": "2026-12-31 16:58 CT",
-  "total": 8,
-  "passed": 8,
+  "total": 14,
+  "passed": 14,
   "failed": 0,
   "suites": [
     {
@@ -40,10 +40,13 @@
       "id": "thermal",
       "name": "Thermal and standard atmosphere checks",
       "schedule": "Mon and Thu, 2:00 PM CT",
-      "total": 0,
-      "passed": 0,
-      "failed": 0,
-      "run_ct": null
+      "run_utc": "2026-12-31T22:58:30Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052013656",
+      "total": 6,
+      "passed": 6,
+      "failed": 0
     },
     {
       "id": "integrity",
@@ -217,6 +220,134 @@
       "run_ct": "2026-12-31 16:58 CT",
       "commit": "06f2696",
       "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53051999268"
+    },
+    {
+      "id": "standard-atmosphere-reference",
+      "suite": "thermal",
+      "name": "US Standard Atmosphere 1976 implementation matches reference values",
+      "icon": "🧪",
+      "status": "pass",
+      "metrics": {
+        "levels_checked": 4,
+        "max_temp_diff_c": 0.0,
+        "max_pressure_rel_diff": 0.0
+      },
+      "detail": "Reference values from the US Standard Atmosphere 1976 tables.",
+      "duration_ms": 0.0,
+      "run_utc": "2026-12-31T22:58:30Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052013656"
+    },
+    {
+      "id": "thermal-profile-vs-standard-atmosphere",
+      "suite": "thermal",
+      "name": "Logged payload temperature compared with the standard atmosphere",
+      "icon": "🌡️",
+      "status": "pass",
+      "metrics": {
+        "fresh_rows": 947,
+        "median_diff_c": 15.7,
+        "min_diff_c": 3.07,
+        "max_diff_c": 22.1,
+        "median_diff_by_band_c": {
+          "0 to 5 km": 11.6,
+          "5 to 10 km": 17.1,
+          "10 to 15 km": 20.9,
+          "15 to 20 km": 19.2,
+          "20 to 25 km": 17.1,
+          "25 to 30 km": 13.5,
+          "30 to 35 km": 11.9
+        },
+        "allowed_abs_diff_c": 30
+      },
+      "detail": "Difference is logged sensor temperature minus US76 temperature at the GPS altitude. The payload sensor reads warmer than outside air.",
+      "duration_ms": 3.5,
+      "run_utc": "2026-12-31T22:58:30Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052013656"
+    },
+    {
+      "id": "troposphere-lapse-rate",
+      "suite": "thermal",
+      "name": "Tropospheric cooling rate from the logged profile",
+      "icon": "❄️",
+      "status": "pass",
+      "metrics": {
+        "rows": 344,
+        "lapse_rate_c_per_km": 5.29,
+        "standard_lapse_c_per_km": 6.5,
+        "plausible_range": [
+          3.0,
+          10.0
+        ]
+      },
+      "detail": "Least squares slope of logged temperature against GPS altitude on ascent between 1 km and 10 km.",
+      "duration_ms": 2.4,
+      "run_utc": "2026-12-31T22:58:30Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052013656"
+    },
+    {
+      "id": "cold-point-detection",
+      "suite": "thermal",
+      "name": "Coldest logged temperature and its altitude",
+      "icon": "🧊",
+      "status": "pass",
+      "metrics": {
+        "min_temp_c": -39.2,
+        "at_utc": "2026-11-19T23:08:36Z",
+        "gps_altitude_m": 12960.0,
+        "published_min_temp_c": -39.2
+      },
+      "detail": "Coldest row in the cleaned onboard log compared with the published minimum.",
+      "duration_ms": 2.7,
+      "run_utc": "2026-12-31T22:58:30Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052013656"
+    },
+    {
+      "id": "tropopause-estimate",
+      "suite": "thermal",
+      "name": "Tropopause bracketed from the logged profile",
+      "icon": "🪜",
+      "status": "pass",
+      "metrics": {
+        "tropopause_not_below_m": 12000,
+        "tropopause_not_above_m": 12500,
+        "gps_gap_bridged": false,
+        "standard_tropopause_m": 11000,
+        "method": "500 m median bins; base of the first layer after which no layer cools at 2 C/km or more"
+      },
+      "detail": "Bracket for the height where the logged temperature stops falling. Fresh GPS fixes are missing between about 12.9 km and 19.0 km on ascent.",
+      "duration_ms": 2.5,
+      "run_utc": "2026-12-31T22:58:30Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052013656"
+    },
+    {
+      "id": "aprs-vs-onboard-temperature",
+      "suite": "thermal",
+      "name": "APRS tracker and onboard sensor temperatures compared",
+      "icon": "🔁",
+      "status": "pass",
+      "metrics": {
+        "pairs_within_10s": 127,
+        "median_diff_c": -9.5,
+        "median_abs_diff_c": 9.5,
+        "max_abs_diff_c": 37.5,
+        "allowed_median_abs_c": 15
+      },
+      "detail": "Each APRS packet paired with the nearest onboard row within 10 seconds.",
+      "duration_ms": 41.8,
+      "run_utc": "2026-12-31T22:58:30Z",
+      "run_ct": "2026-12-31 16:58 CT",
+      "commit": "06f2696",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052013656"
     }
   ]
 }
