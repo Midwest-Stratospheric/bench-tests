@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "suite": "endpoints",
+      "run_utc": "2026-12-31T23:15:48Z",
+      "run_ct": "2026-12-31 17:15 CT",
+      "commit": "6192d13",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53054058186",
+      "total": 6,
+      "passed": 6,
+      "failed": 0
+    },
+    {
       "suite": "integrity",
       "run_utc": "2026-12-31T23:00:53Z",
       "run_ct": "2026-12-31 17:00 CT",

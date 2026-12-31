@@ -1,0 +1,154 @@
+{
+  "suite": "endpoints",
+  "suite_name": "Public data endpoint, feed and schema checks",
+  "run_utc": "2026-12-31T23:15:48Z",
+  "run_ct": "2026-12-31 17:15 CT",
+  "commit": "6192d13",
+  "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53054058186",
+  "total": 6,
+  "passed": 6,
+  "failed": 0,
+  "tests": [
+    {
+      "id": "endpoint-data-catalog",
+      "suite": "endpoints",
+      "name": "Data catalog /data/v1/catalog.json",
+      "icon": "🌍",
+      "status": "pass",
+      "metrics": {
+        "url": "https://www.aerostratospheric.com/data/v1/catalog.json",
+        "http_status": 200,
+        "latency_ms": 170.0,
+        "bytes": 2530,
+        "content_type": "application/json",
+        "json_valid": true,
+        "schema_ok": true,
+        "datasets": 3
+      },
+      "detail": "One GET request; checks status, latency under 10 s, and schema.",
+      "duration_ms": 3215.1,
+      "run_utc": "2026-12-31T23:15:48Z",
+      "run_ct": "2026-12-31 17:15 CT",
+      "commit": "6192d13",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53054058186"
+    },
+    {
+      "id": "endpoint-bloom-flight-log",
+      "suite": "endpoints",
+      "name": "Project Bloom flight log CSV",
+      "icon": "🌍",
+      "status": "pass",
+      "metrics": {
+        "url": "https://www.aerostratospheric.com/data/flight-logs/project-bloom-2026-11-19.csv",
+        "http_status": 200,
+        "latency_ms": 154.0,
+        "bytes": 100728,
+        "content_type": "text/plain",
+        "columns": [
+          "utc_time",
+          "latitude_deg",
+          "longitude_deg",
+          "heading_deg",
+          "ground_speed_kmh",
+          "gps_altitude_m",
+          "temperature_c",
+          "pressure_pa"
+        ],
+        "data_rows": 1570,
+        "schema_ok": true
+      },
+      "detail": "One GET request; checks status, latency under 10 s, and schema.",
+      "duration_ms": 3157.0,
+      "run_utc": "2026-12-31T23:15:48Z",
+      "run_ct": "2026-12-31 17:15 CT",
+      "commit": "6192d13",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53054058186"
+    },
+    {
+      "id": "endpoint-casey-radiation",
+      "suite": "endpoints",
+      "name": "Casey GMC-800 latest radiation JSON",
+      "icon": "🌍",
+      "status": "pass",
+      "metrics": {
+        "url": "https://www.aerostratospheric.com/data/casey-gmc800/latest.json",
+        "http_status": 200,
+        "latency_ms": 127.0,
+        "bytes": 9993,
+        "content_type": "application/json",
+        "json_valid": true
+      },
+      "detail": "One GET request; checks status, latency under 10 s, and schema.",
+      "duration_ms": 3127.4,
+      "run_utc": "2026-12-31T23:15:48Z",
+      "run_ct": "2026-12-31 17:15 CT",
+      "commit": "6192d13",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53054058186"
+    },
+    {
+      "id": "endpoint-feed-main",
+      "suite": "endpoints",
+      "name": "Main RSS feed /feed.xml",
+      "icon": "🌍",
+      "status": "pass",
+      "metrics": {
+        "url": "https://www.aerostratospheric.com/feed.xml",
+        "http_status": 200,
+        "latency_ms": 122.0,
+        "bytes": 38522,
+        "content_type": "application/xml",
+        "xml_valid": true,
+        "items": 60
+      },
+      "detail": "One GET request; checks status, latency under 10 s, and schema.",
+      "duration_ms": 3186.6,
+      "run_utc": "2026-12-31T23:15:48Z",
+      "run_ct": "2026-12-31 17:15 CT",
+      "commit": "6192d13",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53054058186"
+    },
+    {
+      "id": "endpoint-feed-data",
+      "suite": "endpoints",
+      "name": "Data RSS feed /feeds/data.xml",
+      "icon": "🌍",
+      "status": "pass",
+      "metrics": {
+        "url": "https://www.aerostratospheric.com/feeds/data.xml",
+        "http_status": 200,
+        "latency_ms": 152.0,
+        "bytes": 25692,
+        "content_type": "application/xml",
+        "xml_valid": true,
+        "items": 40
+      },
+      "detail": "One GET request; checks status, latency under 10 s, and schema.",
+      "duration_ms": 3152.9,
+      "run_utc": "2026-12-31T23:15:48Z",
+      "run_ct": "2026-12-31 17:15 CT",
+      "commit": "6192d13",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53054058186"
+    },
+    {
+      "id": "endpoint-uogw-flight-layer",
+      "suite": "endpoints",
+      "name": "UOGW flight layer on GitHub",
+      "icon": "🌍",
+      "status": "pass",
+      "metrics": {
+        "url": "https://raw.githubusercontent.com/Midwest-Stratospheric/Unified-Open-Global-Weather/main/layers/flight/2026-09-19-x2griffon.json",
+        "http_status": 200,
+        "latency_ms": 102.0,
+        "bytes": 1656,
+        "content_type": "text/plain; charset=utf-8",
+        "json_valid": true
+      },
+      "detail": "One GET request; checks status, latency under 10 s, and schema.",
+      "duration_ms": 3102.0,
+      "run_utc": "2026-12-31T23:15:48Z",
+      "run_ct": "2026-12-31 17:15 CT",
+      "commit": "6192d13",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53054058186"
+    }
+  ]
+}
