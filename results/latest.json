@@ -1,9 +1,9 @@
 {
   "title": "Aerostratospheric automated bench test results",
-  "updated_utc": "2026-12-31T22:58:51Z",
-  "updated_ct": "2026-12-31 16:58 CT",
-  "total": 27,
-  "passed": 27,
+  "updated_utc": "2026-12-31T23:00:11Z",
+  "updated_ct": "2026-12-31 17:00 CT",
+  "total": 37,
+  "passed": 37,
   "failed": 0,
   "suites": [
     {
@@ -34,10 +34,13 @@
       "id": "flight",
       "name": "Flight profile, rates and burst altitude regression",
       "schedule": "Wed and Sat, 10:00 AM CT",
-      "total": 0,
-      "passed": 0,
-      "failed": 0,
-      "run_ct": null
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321",
+      "total": 10,
+      "passed": 10,
+      "failed": 0
     },
     {
       "id": "thermal",
@@ -386,6 +389,216 @@
       "run_ct": "2026-12-31 16:58 CT",
       "commit": "70cc0b6",
       "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+    },
+    {
+      "id": "ascent-rate-regression",
+      "suite": "flight",
+      "name": "Mean ascent rate matches the published 4.33 m/s",
+      "icon": "📈",
+      "status": "pass",
+      "metrics": {
+        "intervals": 841,
+        "mean_ascent_mps": 4.332,
+        "published_mps": 4.33,
+        "tolerance_mps": 0.01
+      },
+      "detail": "Time weighted mean of ascent intervals in the derived vertical rate table.",
+      "duration_ms": 3.1,
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321"
+    },
+    {
+      "id": "descent-rate-regression",
+      "suite": "flight",
+      "name": "Mean descent rate matches the published value",
+      "icon": "📉",
+      "status": "pass",
+      "metrics": {
+        "intervals": 105,
+        "mean_descent_mps": -21.416,
+        "fastest_interval_mps": -47.0,
+        "published_mps": -21.42,
+        "tolerance_mps": 0.01
+      },
+      "detail": "Time weighted mean of descent intervals in the derived vertical rate table.",
+      "duration_ms": 2.4,
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321"
+    },
+    {
+      "id": "burst-altitude-regression",
+      "suite": "flight",
+      "name": "Burst altitude from APRS matches the published 98,325 ft",
+      "icon": "💥",
+      "status": "pass",
+      "metrics": {
+        "aprs_peak_ft": 98325,
+        "aprs_peak_time_utc": "2026-11-20T00:11:02Z",
+        "published_burst_ft": 98325,
+        "onboard_peak_m": 30089.0,
+        "aprs_peak_m": 29969.0,
+        "onboard_minus_aprs_m": 120.0
+      },
+      "detail": "Highest APRS altitude compared with the published burst; onboard peak shown for cross reference.",
+      "duration_ms": 5.6,
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321"
+    },
+    {
+      "id": "ascent-predictor-regression",
+      "suite": "flight",
+      "name": "Constant rate ascent predictor reproduces the burst altitude",
+      "icon": "🎯",
+      "status": "pass",
+      "metrics": {
+        "launch_alt_m": 199.0,
+        "ascent_duration_s": 6900.0,
+        "mean_rate_mps": 4.332,
+        "predicted_peak_m": 30089.0,
+        "actual_peak_m": 30089.0,
+        "first_half_rate_mps": 4.289,
+        "first_half_predicted_peak_m": 29795.0,
+        "first_half_error_m": -294.0,
+        "first_half_error_pct": -0.98,
+        "allowed_pct": 15
+      },
+      "detail": "Predictor: launch altitude plus climb rate times ascent duration. The first half climb rate is used as an early prediction.",
+      "duration_ms": 4.6,
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321"
+    },
+    {
+      "id": "flight-phase-labels",
+      "suite": "flight",
+      "name": "Ascent and descent labels split at the peak",
+      "icon": "🔀",
+      "status": "pass",
+      "metrics": {
+        "rows": 1315,
+        "mislabelled": 0,
+        "peak_utc": "2026-11-20T00:11:24Z"
+      },
+      "detail": "Rows up to the peak are ascent, later rows descent.",
+      "duration_ms": 4.1,
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321"
+    },
+    {
+      "id": "flight-duration-regression",
+      "suite": "flight",
+      "name": "Flight timing matches the published summary",
+      "icon": "⏱️",
+      "status": "pass",
+      "metrics": {
+        "log_span_s": 9828.0,
+        "published_log_span_s": 9828,
+        "ascent_s": 6900.0,
+        "published_ascent_s": 6900,
+        "flight_time_s": 8298
+      },
+      "detail": "Log span and ascent duration recomputed from timestamps.",
+      "duration_ms": 3.9,
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321"
+    },
+    {
+      "id": "earlier-flights-profile-consistency",
+      "suite": "flight",
+      "name": "Earlier flight summaries are internally consistent",
+      "icon": "🧮",
+      "status": "pass",
+      "metrics": {
+        "checks": {
+          "x1_burst_ft_from_km": true,
+          "x1_ascent_plus_descent": true,
+          "x1_times_duration": true,
+          "x2_ascent_plus_descent": true,
+          "x2_times_duration": true,
+          "x2_ascent_rate": true,
+          "x2_isa_burst_temp": true,
+          "x2_isa_burst_pressure": true
+        },
+        "x2_climb_ft_s_recomputed": 16.55,
+        "x2_isa_temp_c_recomputed": -48.96,
+        "x2_isa_pressure_hpa_recomputed": 17.01,
+        "x1_burst_ft": 59000,
+        "x2_burst_ft": 90356
+      },
+      "detail": "x1Albatross (Sep 12, 2026) and X2Griffon (Sep 19, 2026) summaries: durations, unit conversions, climb rate and standard atmosphere values.",
+      "duration_ms": 0.1,
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321"
+    },
+    {
+      "id": "ground-speed-consistency",
+      "suite": "flight",
+      "name": "APRS speed in knots converts to the km/h column",
+      "icon": "🏃",
+      "status": "pass",
+      "metrics": {
+        "packets": 134,
+        "max_diff_kmh": 0.484,
+        "tolerance_kmh": 0.5
+      },
+      "detail": "Knots to km/h conversion, allowing for rounding.",
+      "duration_ms": 0.8,
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321"
+    },
+    {
+      "id": "gps-vs-barometric-altitude",
+      "suite": "flight",
+      "name": "GPS altitude and barometric altitude are consistent",
+      "icon": "📐",
+      "status": "pass",
+      "metrics": {
+        "rows_compared": 530,
+        "correlation": 0.99998,
+        "median_baro_minus_gps_m": -308.0,
+        "min_diff_m": -606.0,
+        "max_diff_m": -38.8,
+        "min_correlation": 0.995
+      },
+      "detail": "Barometric altitude from logged pressure using US76, only on rows where pressure is valid and the GPS fix is fresh. The offset reflects the day's surface pressure and sensor bias.",
+      "duration_ms": 17.9,
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321"
+    },
+    {
+      "id": "pressure-falls-during-ascent",
+      "suite": "flight",
+      "name": "Valid pressure readings fall as the balloon climbs",
+      "icon": "📉",
+      "status": "pass",
+      "metrics": {
+        "rows": 448,
+        "correlation_altitude_pressure": -0.98684,
+        "max_correlation": -0.95
+      },
+      "detail": "Correlation between GPS altitude and pressure on ascent.",
+      "duration_ms": 4.1,
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321"
     },
     {
       "id": "standard-atmosphere-reference",

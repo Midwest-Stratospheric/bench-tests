@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "suite": "flight",
+      "run_utc": "2026-12-31T23:00:11Z",
+      "run_ct": "2026-12-31 17:00 CT",
+      "commit": "9c295b2",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052186321",
+      "total": 10,
+      "passed": 10,
+      "failed": 0
+    },
+    {
       "suite": "sensors",
       "run_utc": "2026-12-31T22:58:51Z",
       "run_ct": "2026-12-31 16:58 CT",
