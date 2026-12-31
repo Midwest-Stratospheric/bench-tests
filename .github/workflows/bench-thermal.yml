@@ -1,0 +1,59 @@
+name: Bench tests thermal and standard atmosphere checks
+
+on:
+  schedule:
+    # Mon and Thu 2:00 PM Central Standard Time (20:00 UTC)
+    - cron: '0 20 * * 1,4'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aerostratospheric-bench-results
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run thermal and standard atmosphere checks
+        id: bench
+        continue-on-error: true
+        run: python3 bench/run_bench.py --suite thermal --out results/suites/thermal.json
+
+      - name: Merge results
+        run: python3 bench/merge_results.py
+
+      - name: Commit results
+        run: |
+          git config user.name "Aerostratospheric Bench Tests"
+          git config user.email "launchcontrol@aerostratospheric.com"
+          git add results/
+          if git diff --cached --quiet; then
+            echo "No result changes."
+            exit 0
+          fi
+          git commit -m "Bench results: thermal run $GITHUB_RUN_NUMBER"
+          for i in 1 2 3 4 5; do
+            if git push origin HEAD:main; then exit 0; fi
+            git pull --rebase origin main
+            sleep 5
+          done
+          exit 1
+
+      - name: Fail the job if any bench test failed
+        if: steps.bench.outcome == 'failure'
+        run: exit 1
