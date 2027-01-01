@@ -1,10 +1,10 @@
 {
   "suite": "sensors",
   "suite_name": "Sensor data sanity and range checks",
-  "run_utc": "2026-12-31T22:58:51Z",
-  "run_ct": "2026-12-31 16:58 CT",
-  "commit": "70cc0b6",
-  "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080",
+  "run_utc": "2027-01-01T21:56:32Z",
+  "run_ct": "2027-01-01 15:56 CT",
+  "commit": "57411f7",
+  "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53205623813",
   "total": 8,
   "passed": 8,
   "failed": 0,
@@ -26,11 +26,11 @@
         ]
       },
       "detail": "Limits are the physical range for Earth atmosphere from the surface to the stratopause.",
-      "duration_ms": 3.9,
-      "run_utc": "2026-12-31T22:58:51Z",
-      "run_ct": "2026-12-31 16:58 CT",
-      "commit": "70cc0b6",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+      "duration_ms": 4.3,
+      "run_utc": "2027-01-01T21:56:32Z",
+      "run_ct": "2027-01-01 15:56 CT",
+      "commit": "57411f7",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53205623813"
     },
     {
       "id": "onboard-pressure-range",
@@ -46,11 +46,11 @@
         "unflagged_rows_above_108000_pa": 0
       },
       "detail": "Checked on rows with valid pressure. Readings above 108,000 Pa occur only where the sensor is flagged at its floor region during descent.",
-      "duration_ms": 2.8,
-      "run_utc": "2026-12-31T22:58:51Z",
-      "run_ct": "2026-12-31 16:58 CT",
-      "commit": "70cc0b6",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+      "duration_ms": 2.9,
+      "run_utc": "2027-01-01T21:56:32Z",
+      "run_ct": "2027-01-01 15:56 CT",
+      "commit": "57411f7",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53205623813"
     },
     {
       "id": "onboard-pressure-sensor-floor",
@@ -65,11 +65,11 @@
         "unflagged_rows_near_floor": 0
       },
       "detail": "The pressure sensor bottoms out near its floor; flagged rows are excluded from pressure based checks.",
-      "duration_ms": 2.7,
-      "run_utc": "2026-12-31T22:58:51Z",
-      "run_ct": "2026-12-31 16:58 CT",
-      "commit": "70cc0b6",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+      "duration_ms": 3.0,
+      "run_utc": "2027-01-01T21:56:32Z",
+      "run_ct": "2027-01-01 15:56 CT",
+      "commit": "57411f7",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53205623813"
     },
     {
       "id": "onboard-gps-altitude-range",
@@ -83,11 +83,11 @@
         "max_m": 30089.0
       },
       "detail": "Range check on GPS altitude.",
-      "duration_ms": 3.0,
-      "run_utc": "2026-12-31T22:58:51Z",
-      "run_ct": "2026-12-31 16:58 CT",
-      "commit": "70cc0b6",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+      "duration_ms": 3.2,
+      "run_utc": "2027-01-01T21:56:32Z",
+      "run_ct": "2027-01-01 15:56 CT",
+      "commit": "57411f7",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53205623813"
     },
     {
       "id": "onboard-peak-altitude",
@@ -103,11 +103,11 @@
         "published_peak_utc": "2026-11-20T00:11:24Z"
       },
       "detail": "Peak recomputed from the cleaned onboard log and compared with the published flight summary.",
-      "duration_ms": 3.0,
-      "run_utc": "2026-12-31T22:58:51Z",
-      "run_ct": "2026-12-31 16:58 CT",
-      "commit": "70cc0b6",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+      "duration_ms": 3.9,
+      "run_utc": "2027-01-01T21:56:32Z",
+      "run_ct": "2027-01-01 15:56 CT",
+      "commit": "57411f7",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53205623813"
     },
     {
       "id": "onboard-gps-fix-flags",
@@ -121,11 +121,11 @@
         "mismatches": 0
       },
       "detail": "Lock code 3 means a fresh fix; other codes repeat the last fix.",
-      "duration_ms": 3.0,
-      "run_utc": "2026-12-31T22:58:51Z",
-      "run_ct": "2026-12-31 16:58 CT",
-      "commit": "70cc0b6",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+      "duration_ms": 3.3,
+      "run_utc": "2027-01-01T21:56:32Z",
+      "run_ct": "2027-01-01 15:56 CT",
+      "commit": "57411f7",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53205623813"
     },
     {
       "id": "aprs-temperature-range",
@@ -143,11 +143,11 @@
         ]
       },
       "detail": "Range check on tracker temperature.",
-      "duration_ms": 0.5,
-      "run_utc": "2026-12-31T22:58:51Z",
-      "run_ct": "2026-12-31 16:58 CT",
-      "commit": "70cc0b6",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+      "duration_ms": 0.6,
+      "run_utc": "2027-01-01T21:56:32Z",
+      "run_ct": "2027-01-01 15:56 CT",
+      "commit": "57411f7",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53205623813"
     },
     {
       "id": "aprs-satellite-count",
@@ -163,11 +163,11 @@
         "low_sat_unflagged": 0
       },
       "detail": "GPS satellite count between 0 and 32; fixes with fewer than 4 satellites should carry a data flag.",
-      "duration_ms": 0.5,
-      "run_utc": "2026-12-31T22:58:51Z",
-      "run_ct": "2026-12-31 16:58 CT",
-      "commit": "70cc0b6",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052059080"
+      "duration_ms": 0.6,
+      "run_utc": "2027-01-01T21:56:32Z",
+      "run_ct": "2027-01-01 15:56 CT",
+      "commit": "57411f7",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53205623813"
     }
   ]
 }
