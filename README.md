@@ -37,3 +37,10 @@ Flight and radiation data: CC BY 4.0, Aerostratospheric. UOGW dataset DOI 10.579
 * `results/history.json`: one entry per run.
 
 Run locally: `python3 bench/run_bench.py --suite all`
+
+
+## Related Aerostratospheric pages
+
+- [Automated bench test results](https://www.aerostratospheric.com/bench-tests.html)
+- [Payload preparation SOP](https://www.aerostratospheric.com/sop-ops-005-payload-preparation-and-pre-flight-checks.html)
+- [Standard Operating Procedures library](https://www.aerostratospheric.com/standard-operating-procedures.html)
