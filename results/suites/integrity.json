@@ -1,10 +1,10 @@
 {
   "suite": "integrity",
   "suite_name": "Timestamp, unit and file integrity",
-  "run_utc": "2026-12-31T23:00:53Z",
-  "run_ct": "2026-12-31 17:00 CT",
-  "commit": "c122905",
-  "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052298155",
+  "run_utc": "2027-01-02T00:57:38Z",
+  "run_ct": "2027-01-01 18:57 CT",
+  "commit": "e6ea887",
+  "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53226208981",
   "total": 8,
   "passed": 8,
   "failed": 0,
@@ -22,11 +22,11 @@
         "last_utc": "2026-11-20T00:34:42Z"
       },
       "detail": "No duplicate or reversed timestamps.",
-      "duration_ms": 8.7,
-      "run_utc": "2026-12-31T23:00:53Z",
-      "run_ct": "2026-12-31 17:00 CT",
-      "commit": "c122905",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052298155"
+      "duration_ms": 5.6,
+      "run_utc": "2027-01-02T00:57:38Z",
+      "run_ct": "2027-01-01 18:57 CT",
+      "commit": "e6ea887",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53226208981"
     },
     {
       "id": "onboard-sampling-interval",
@@ -49,11 +49,11 @@
         ]
       },
       "detail": "Intervals other than 6 seconds compared with the gaps listed in the published summary.",
-      "duration_ms": 6.2,
-      "run_utc": "2026-12-31T23:00:53Z",
-      "run_ct": "2026-12-31 17:00 CT",
-      "commit": "c122905",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052298155"
+      "duration_ms": 4.8,
+      "run_utc": "2027-01-02T00:57:38Z",
+      "run_ct": "2027-01-01 18:57 CT",
+      "commit": "e6ea887",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53226208981"
     },
     {
       "id": "aprs-timestamps-increasing",
@@ -67,10 +67,10 @@
       },
       "detail": "No duplicate or reversed packet times.",
       "duration_ms": 0.8,
-      "run_utc": "2026-12-31T23:00:53Z",
-      "run_ct": "2026-12-31 17:00 CT",
-      "commit": "c122905",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052298155"
+      "run_utc": "2027-01-02T00:57:38Z",
+      "run_ct": "2027-01-01 18:57 CT",
+      "commit": "e6ea887",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53226208981"
     },
     {
       "id": "utc-format",
@@ -83,11 +83,11 @@
         "bad_format": 0
       },
       "detail": "Format YYYY-MM-DDTHH:MM:SSZ.",
-      "duration_ms": 9.5,
-      "run_utc": "2026-12-31T23:00:53Z",
-      "run_ct": "2026-12-31 17:00 CT",
-      "commit": "c122905",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052298155"
+      "duration_ms": 10.4,
+      "run_utc": "2027-01-02T00:57:38Z",
+      "run_ct": "2027-01-01 18:57 CT",
+      "commit": "e6ea887",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53226208981"
     },
     {
       "id": "feet-metre-units",
@@ -101,11 +101,11 @@
         "tolerance_ft": 2.0
       },
       "detail": "Metres divided by 0.3048 compared with the feet column. APRS metres are whole numbers, so up to about 1.7 ft of difference comes from rounding.",
-      "duration_ms": 4.2,
-      "run_utc": "2026-12-31T23:00:53Z",
-      "run_ct": "2026-12-31 17:00 CT",
-      "commit": "c122905",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052298155"
+      "duration_ms": 4.8,
+      "run_utc": "2027-01-02T00:57:38Z",
+      "run_ct": "2027-01-01 18:57 CT",
+      "commit": "e6ea887",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53226208981"
     },
     {
       "id": "pressure-unit-columns",
@@ -117,11 +117,11 @@
         "max_diff_hpa": 0.0
       },
       "detail": "Pa divided by 100 compared with hPa.",
-      "duration_ms": 3.1,
-      "run_utc": "2026-12-31T23:00:53Z",
-      "run_ct": "2026-12-31 17:00 CT",
-      "commit": "c122905",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052298155"
+      "duration_ms": 4.0,
+      "run_utc": "2027-01-02T00:57:38Z",
+      "run_ct": "2027-01-01 18:57 CT",
+      "commit": "e6ea887",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53226208981"
     },
     {
       "id": "sounding-matches-clean-log",
@@ -136,11 +136,11 @@
         "value_mismatches": 0
       },
       "detail": "Altitude, temperature and pressure for each sounding timestamp.",
-      "duration_ms": 9.5,
-      "run_utc": "2026-12-31T23:00:53Z",
-      "run_ct": "2026-12-31 17:00 CT",
-      "commit": "c122905",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052298155"
+      "duration_ms": 9.4,
+      "run_utc": "2027-01-02T00:57:38Z",
+      "run_ct": "2027-01-01 18:57 CT",
+      "commit": "e6ea887",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53226208981"
     },
     {
       "id": "data-file-checksums",
@@ -153,11 +153,11 @@
         "changed": []
       },
       "detail": "Detects accidental edits to the recorded flight data.",
-      "duration_ms": 0.6,
-      "run_utc": "2026-12-31T23:00:53Z",
-      "run_ct": "2026-12-31 17:00 CT",
-      "commit": "c122905",
-      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53052298155"
+      "duration_ms": 0.5,
+      "run_utc": "2027-01-02T00:57:38Z",
+      "run_ct": "2027-01-01 18:57 CT",
+      "commit": "e6ea887",
+      "run_url": "https://github.com/Midwest-Stratospheric/bench-tests/actions/runs/53226208981"
     }
   ]
 }
